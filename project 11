@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #grad1 {
+                height : 200px;
+                background-image:linear-gradient(to right,white ,pink,red,maroon)  
+            }
+            #grad2 {
+                height : 200px;
+                background-image:linear-gradient(to bottom,white ,pink,red,maroon) 
+            
+       </style>
+    </head>
+
+       <body>
+            <div id="grad1" style="text-align:center;margin-auto colour:black ; font-size:30px ;font-weight:bold">
+
+            <div id="grad2" style="text-align:center;margin-auto colour:black ; font-size:30px ;font-weight:bold">
+            Welcome to the world of CSS Gradients.
+            IT is used to create smooth transitions between two or more specified colors.
+            WE can use linear gradients and radial gradients.IT is widely used in web design to enhance the visual appeal of websites and user interfaces.IT can be applied to backgrounds, buttons, text, and other elements to create eye-catching effects.it can be used easily.
+            
+            </div>
+            </body>
+
+</html>
